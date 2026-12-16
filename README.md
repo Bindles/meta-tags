@@ -25,8 +25,6 @@ Not on crates.io yet. Use a git dependency:
 meta-tags = { git = "https://github.com/Bindles/meta-tags" }
 ```
 
-Not on crates.io yet. Use a path dependency:
-
 Zero dependencies.
 
 ## Quick start
