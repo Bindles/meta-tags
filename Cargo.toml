@@ -1,0 +1,13 @@
+[package]
+name = "meta-tags"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+authors = ["Bindles"]
+description = "Meta tag builder shaped like the meta-tags gem: title, description, canonical, Open Graph, Twitter, escaping and removal."
+repository = "https://github.com/Bindles/meta-tags"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/meta-tags"
+readme = "README.md"
+keywords = ["rustports", "rust", "rails"]
+categories = ["development-tools"]
